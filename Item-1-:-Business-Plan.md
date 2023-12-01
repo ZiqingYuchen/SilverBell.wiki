@@ -1,4 +1,4 @@
-A. Name of the business: SilverbellEducation
+A. Name of the business: Silverbell Education
 
 B. Statement of long-term goals: 
 At Silverbell Education, our goal is to make a digital learning space that is open to everyone and where anyone can legally read free, high-quality e-books. We were motivated by a deep understanding of what students and teachers need, especially since textbooks are so expensive. Many students can't afford to buy expensive textbooks, but free eBooks that have been stolen have violated the rights of original authors for a long time, and the internet is full of scam sites. Our goal is to make a lot of e-book resources available through new technology and legal means, while also protecting the legal rights of authors and making education more accessible to everyone.
