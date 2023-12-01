@@ -1,4 +1,3 @@
-
 A. Experimentation (to test OKRs of Strategy)
 OKR 1: 90% of users agree with the plan.
 Experiment: Make a usability study questionnaire to find out how satisfied users are with the product and how likely they are to recommend it.
