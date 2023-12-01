@@ -11,7 +11,7 @@ C. Opportunities outside the company:
 First, we'll work with publishers to put together a library of real free eBooks. Second, we will form partnerships with educational institutions like schools and universities to offer personalized ways to learn different subjects. At the same time, we will also look for sponsorship from other tech companies to help us improve and create new technologies for digital learning platforms.
 
 D.Teams
-![屏幕截图 2023-11-30 182424](https://github.com/ZiqingYuchen/SilverBell/assets/146509206/d0d381fc-d590-46f1-adfb-8093e0464389)
+![image](https://github.com/ZiqingYuchen/SilverBell/assets/146509206/d9d4fb42-1da4-40c0-8b76-6c6317de5402)
 I am good at what I do because I know a lot about the education business and I also can help students learn.
 
 E.The strategic plan for the next three to five years is made up of the following:
