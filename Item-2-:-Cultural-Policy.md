@@ -1,4 +1,3 @@
-
 A. Core values: At Silverbell Education, our core values show how much we care about social justice and educational access. People should think of our company as one that values respect, fairness, and new ideas. These are our core values:
 Educational Equity: We believe that all people, no matter how much money they have, should be able to access high-quality learning materials.
 Innovation: We want our team members to keep looking for new ways to do things and technologies that can help them learn better.
