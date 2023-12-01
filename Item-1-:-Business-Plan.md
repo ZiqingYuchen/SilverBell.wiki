@@ -15,8 +15,8 @@ D.Teams
 I am good at what I do because I know a lot about the education business and I also can help students learn.
 
 E.The strategic plan for the next three to five years is made up of the following:
-Copyright Compliance: Build long-term relationships with authors and publishers to make sure that the eBook resources you offer are legal. OKR: Make deals with at least five publishers to work together to offer legal eBook resources.
-User Growth: Work with schools to get more people to use the app and spread the word about your brand. 
+Copyright Compliance: Build long-term relationships with authors and publishers to make sure that the eBook resources we offer are legal. OKR: Make deals with at least five publishers to work together to offer legal eBook resources.
+User Growth: Work with schools to get more people to use the app and spread the word about our brand. 
 OKR: Make at least 20% more people sign up to use the site.
 Innovations in technology: To make the user experience better, update the platform and add smart learning features. 
 OKR: Start a paid learning program to cover the cost of putting out free books.
