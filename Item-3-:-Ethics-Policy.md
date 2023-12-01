@@ -1,7 +1,7 @@
 The Ethics Policy's main plan is:
 1. Justice and fairness: We are dedicated to making sure that our business not only follows strict rules of fairness but also works for social justice. This means that we will try to keep the system free of bias and discrimination, pay attention to how it affects different social groups, and build fairness into it.
-2. A diverse workforce: We know how important it is to have a diverse group of people working on AI systems. We will work to get smart, talented people from a range of cultures, backgrounds, and experiences to join our team so that we can get new ideas and perspectives.
-3. Joint Research: We support research that brings together people from different fields. In other words, we work together with experts in the social sciences, ethics, law, and other fields to fully understand and solve the social and moral problems that AI causes.
+2. A diverse workforce: We know how important it is to have a diverse group of people working on Education systems. We will work to get smart, talented people from a range of cultures, backgrounds, and experiences to join our team so that we can get new ideas and perspectives.
+3. Joint Research: We support research that brings together people from different fields. In other words, we work together with experts in the social sciences, ethics, law, and other fields to fully understand and solve the social and moral problems that our society has now.
 4. Analysis of race, gender, and power: We will keep looking at our team for any possible biases based on race, gender, or power. We will work to make sure that unfair treatment doesn't happen and fix any problems that are found.
 5. Getting involved in policymaking and strategic litigation: We will help make and support policies that help keep knowledge sharing under control. If it's necessary, we will actively support strategic litigation to push for more openness and accountability in the industry as a whole.
 
