@@ -16,8 +16,10 @@ I am good at what I do because I know a lot about the education business and I a
 
 E.The strategic plan for the next three to five years is made up of the following:
 Copyright Compliance: Build long-term relationships with authors and publishers to make sure that the eBook resources you offer are legal. OKR: Make deals with at least five publishers to work together to offer legal eBook resources.
-User Growth: Work with schools to get more people to use the app and spread the word about your brand. OKR: Make at least 20% more people sign up to use the site.
-Innovations in technology: To make the user experience better, update the platform and add smart learning features. OKR: Start a paid learning program to cover the cost of putting out free books.
+User Growth: Work with schools to get more people to use the app and spread the word about your brand. 
+OKR: Make at least 20% more people sign up to use the site.
+Innovations in technology: To make the user experience better, update the platform and add smart learning features. 
+OKR: Start a paid learning program to cover the cost of putting out free books.
 As an example, Spotify is a free music company that has built a legitimate digital music platform by working with many record labels and artists to offer users high-quality free music resources. We can learn from their success that there must be a way to share resources while also protecting the rights of creators and the need to keep looking for new technologies.
 Our partnerships with publishers and authors, the fact that we offer legal eBook resources, and our use of cutting-edge technology will set us apart from other platforms that do similar things. We are dedicated to giving our users a real and trustworthy free eBook platform, and we will never let them miss out on learning because of high fees.
 
